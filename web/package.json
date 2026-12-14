@@ -27,7 +27,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
     "@capacitor/android": "8.6.2",
-    "@capacitor/cli": "8.6.2",
+    "@capacitor/cli": "8.7.1",
     "@capacitor/core": "8.6.2",
     "@playwright/test": "1.65.1",
     "@tailwindcss/vite": "^4.3.5",
